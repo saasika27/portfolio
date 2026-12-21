@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Skills - Saasika</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">About Me</a>
+    <a href="career.html">Career</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+  </nav>
+
+  <div class="container">
+    <h1>Skills & Activities</h1>
+    <p>Click on any skill badge below:</p>
+
+    <!-- Programming Languages -->
+    <div class="card">
+      <h3>Programming Languages</h3>
+      <span class="badge" onclick="showSkillInfo('C')">C</span>
+      <span class="badge" onclick="showSkillInfo('C++')">C++</span>
+      <span class="badge" onclick="showSkillInfo('Java')">Java</span>
+      <span class="badge" onclick="showSkillInfo('Python')">Python</span>
+    </div>
+
+    <!-- Web Technologies -->
+    <div class="card">
+      <h3>Web Technologies</h3>
+      <span class="badge" onclick="showSkillInfo('HTML')">HTML</span>
+      <span class="badge" onclick="showSkillInfo('CSS')">CSS</span>
+      <span class="badge" onclick="showSkillInfo('JavaScript')">JavaScript</span>
+    </div>
+ <!-- Database -->
+    <div class="card">
+      <h3>Database</h3>
+      <span class="badge" onclick="showSkillInfo('MongoDB')">MongoDB</span>
+      <span class="badge" onclick="showSkillInfo('Mysql')">Mysql</span>
+      <span class="badge" onclick="showSkillInfo('Postgressql')">Postgressql</span>
+          </div>
+
+
+    <p id="skill-note" style="color: #4f46e5; font-weight: bold; margin-top: 10px;"></p>
+
+    <!-- Extra-Curricular Activities -->
+    <div class="card">
+      <h3>Extra-Curricular Activities</h3>
+      <ul>
+        <li>Active participant in college coding contests and technical symposiums</li>
+        <li>Member of the IT Department Student Association</li>
+        <li>Participated in workshops on Web Development and Python Programming</li>
+        <li>Volunteered in school and college cultural & sports events</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

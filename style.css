@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #eef2ff; /* Soft Indigo Background */
+  color: #1e1b4b;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #3730a3; /* Deep Indigo */
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a5b4fc;
+}
+
+/* Main Content Box */
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #3730a3;
+}
+
+/* Section Boxes */
+.card {
+  background-color: #f8fafc;
+  border-left: 5px solid #4f46e5;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+/* Skill Badges */
+.badge {
+  display: inline-block;
+  background-color: #4f46e5;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Simple Button */
+.btn {
+  background-color: #4f46e5;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.btn:hover {
+  background-color: #3730a3;
+}
+
+/* Side-by-side Layout (Text Left, Photo Right) */
+.profile-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.profile-text {
+  flex: 1; /* Takes up the left space */
+}
+
+.profile-image {
+  text-align: center;
+}
+
+/* Larger Round Photo Frame */
+.profile-pic {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;       /* Round shape */
+  object-fit: cover;
+  border: 5px solid #4f46e5;
+  background-color: #c7d2fe;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
